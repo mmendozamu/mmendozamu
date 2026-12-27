@@ -6,9 +6,9 @@ Hola, soy Marcelo. Ayudo a emprendedores, pymes e instituciones a pasar de la id
 
 ## Qué hago
 
-- **[Talleres](https://mmendozamu.github.io/talleres/) y mentoría:** quince temas de innovación, negocios, costos, marketing e inteligencia artificial
+- **[Talleres](https://mmendozamu.github.io/talleres/) y mentoría:** dieciséis temas de innovación, negocios, costos, marketing e inteligencia artificial
 - **[Pro Gestión](https://mmendozamu.github.io/pro-gestion/), mi consultoría empresarial:** formulación de proyectos, planificación estratégica, procesos y matrices de trabajo. Trabajo como profesional independiente o como agencia
-- **Desarrollo digital con IA:** páginas web, tiendas e-commerce, plantillas y paneles de gestión
+- **[Soluciones digitales con IA](https://mmendozamu.github.io/digital/):** páginas web, tiendas e-commerce, plantillas y paneles de gestión
 - **Automatizaciones y agentes de IA** para responder, agendar, cotizar y ordenar información
 
 Trabajo por etapas: diagnosticar, diseñar, implementar, evaluar y mejorar. Lo que aprendo al evaluar sirve para partir mejor la próxima vez.
