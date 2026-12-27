@@ -37,4 +37,4 @@ Diagnosticar, diseñar, implementar, evaluar y mejorar. Es un ciclo de mejora co
 
 ## Conversemos
 
-[WhatsApp +56 9 1021 3406](https://wa.me/56910213406) | [Mi página](https://mmendozamu.github.io) | [LinkedIn](https://www.linkedin.com/in/mendozamarcelo) | [Instagram](https://www.instagram.com/marcelomendozabiobio/)
+[WhatsApp](https://wa.me/56910213406) | [Mi página](https://mmendozamu.github.io) | [LinkedIn](https://www.linkedin.com/in/mendozamarcelo) | [Instagram](https://www.instagram.com/marcelomendozabiobio/)
