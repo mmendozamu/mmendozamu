@@ -2,7 +2,9 @@
 
 Hola, soy Marcelo. Ayudo a emprendedores, pymes e instituciones a pasar de la idea a la acción. Hago talleres y consultoría, y también construyo páginas web, automatizaciones y agentes con inteligencia artificial generativa.
 
-Soy Ingeniero (E) en Administración de Empresas, UCSC, y mentor certificado. Trabajo en la Región del Biobío, Chile, donde he sido relator de innovación y emprendimiento en San Pedro de la Paz, Talcahuano y Los Ángeles, y mentor en Concepción.
+Soy Ingeniero (E) en Administración de Empresas, UCSC, y mentor certificado. Me especialicé con un Diploma en Desarrollo de Ecosistemas de Innovación y Emprendimiento (UCSC y Universidad de Concepción, 2024) y un Diplomado en Emprendimiento, Innovación y Modelos de Negocios Digitales (Universidad Viña del Mar, 2023).
+
+Trabajo en la Región del Biobío, Chile, donde he sido relator de innovación y emprendimiento en San Pedro de la Paz, Talcahuano y Los Ángeles, y mentor en Concepción.
 
 ## Qué hago
 
