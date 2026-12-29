@@ -21,6 +21,8 @@ Trabajo por etapas: diagnosticar, diseñar, implementar, evaluar y mejorar. Lo q
 | [**Asedio Estelar**](https://github.com/mmendozamu/asedio-estelar) | Juego arcade que se instala en el celular y funciona sin internet. [Jugar](https://mmendozamu.github.io/asedio-estelar/) | Disponible |
 | [**Matriz de mentoría**](https://claude.ai/artifact/NeoGDkyW5x2S8o55UFpQ9z) | Diagnóstico de un emprendimiento, con puntaje y plan de acción | Disponible |
 | [**Asistente de WhatsApp**](https://mmendozamu.github.io/proyectos/asistente-whatsapp/) | Responde por texto o audio, revisa la agenda y coordina reuniones. Hecho con n8n | Demo funcionando |
+| [**Pro Gestión Almacén**](https://mmendozamu.github.io/proyectos/pro-gestion-almacen/) | Punto de venta para almacenes y minimarkets, con y sin internet. [Ver el video](https://mmendozamu.github.io/proyectos/pro-gestion-almacen/#t-video) | Piloto |
+| [**Pro Gestión Café**](https://mmendozamu.github.io/proyectos/pro-gestion-cafe/) | Punto de venta para cafeterías: mesas, comandas y cuenta dividida. [Ver el video](https://mmendozamu.github.io/proyectos/pro-gestion-cafe/#t-video) | Piloto |
 | **Panel de licitaciones** | Busca oportunidades en Mercado Público y ordena el seguimiento | En uso propio |
 | **A Buen Puerto** | Juego de rol y cartas para aprender modelos de negocio en talleres | En pruebas |
 | [**Trazia**](https://mmendozamu.github.io/proyectos/trazia/) | Reúne datos de inventario repartidos. Hecha con Python, Streamlit y SQLite | Proyecto de título |
