@@ -1,6 +1,6 @@
 ![Marcelo Mendoza. Talleres, consultoría y soluciones digitales con inteligencia artificial. Región del Biobío, Chile.](img/encabezado.png)
 
-Hola, soy Marcelo. Ayudo a emprendedores, pymes e instituciones a pasar de la idea a la acción. Hago talleres y consultoría, y también construyo páginas web, automatizaciones y agentes con inteligencia artificial generativa.
+Hola, soy Marcelo Mendoza, relator y consultor para pymes en la Región del Biobío, Chile. Ayudo a emprendedores, pymes e instituciones a pasar de la idea a la acción. Hago talleres y consultoría, y también construyo páginas web, automatizaciones y agentes con inteligencia artificial generativa.
 
 [**Ver mi página**](https://mmendozamu.github.io) | [Talleres](https://mmendozamu.github.io/talleres/) | [Consultoría](https://mmendozamu.github.io/pro-gestion/) | [Recursos gratis](https://mmendozamu.github.io/recursos/) | [WhatsApp](https://wa.me/56910213406)
 
