@@ -15,6 +15,8 @@ Trabajo por etapas: diagnosticar, diseñar, implementar, evaluar y mejorar. Lo q
 
 ## Proyectos
 
+[**Ver los proyectos en video**](https://mmendozamu.github.io/proyectos/). Cada uno dura menos de un minuto.
+
 | Proyecto | De qué se trata | Estado |
 |---|---|---|
 | [**Ema System**](https://mmendozamu.github.io/proyectos/ema-system/) | Mi asistente de IA: calcula, cotiza, busca en mis documentos y prepara archivos. Hecha con Python | En uso propio |
@@ -24,7 +26,7 @@ Trabajo por etapas: diagnosticar, diseñar, implementar, evaluar y mejorar. Lo q
 | [**Pro Gestión Almacén**](https://mmendozamu.github.io/proyectos/pro-gestion-almacen/) | Punto de venta para almacenes y minimarkets, con y sin internet. [Ver el video](https://mmendozamu.github.io/proyectos/pro-gestion-almacen/#t-video) | Piloto |
 | [**Pro Gestión Café**](https://mmendozamu.github.io/proyectos/pro-gestion-cafe/) | Punto de venta para cafeterías: mesas, comandas y cuenta dividida. [Ver el video](https://mmendozamu.github.io/proyectos/pro-gestion-cafe/#t-video) | Piloto |
 | **Panel de licitaciones** | Busca oportunidades en Mercado Público y ordena el seguimiento | En uso propio |
-| **A Buen Puerto** | Juego de rol y cartas para aprender modelos de negocio en talleres | En pruebas |
+| [**A Buen Puerto**](https://mmendozamu.github.io/proyectos/#a-buen-puerto) | Juego de rol y cartas para aprender modelos de negocio en talleres | En pruebas |
 | [**Trazia**](https://mmendozamu.github.io/proyectos/trazia/) | Reúne datos de inventario repartidos. Hecha con Python, Streamlit y SQLite | Proyecto de título |
 | **Sistema de gestión financiera** | Herramienta de Pro Gestión para pymes, con Excel y VBA | En desarrollo |
 | **Trazo Vivo** | Dibujos hechos a mano convertidos en cuentos y cortos animados | En desarrollo |
