@@ -20,7 +20,7 @@ Trabajo por etapas: diagnosticar, diseñar, implementar, evaluar y mejorar. Lo q
 | [**Ema System**](https://mmendozamu.github.io/proyectos/ema-system/) | Mi asistente de IA: calcula, cotiza, busca en mis documentos y prepara archivos. Hecha con Python | En uso propio |
 | [**Asedio Estelar**](https://github.com/mmendozamu/asedio-estelar) | Juego arcade que se instala en el celular y funciona sin internet. [Jugar](https://mmendozamu.github.io/asedio-estelar/) | Disponible |
 | [**Matriz de mentoría**](https://claude.ai/artifact/NeoGDkyW5x2S8o55UFpQ9z) | Diagnóstico de un emprendimiento, con puntaje y plan de acción | Disponible |
-| **Asistente de WhatsApp** | Responde consultas y propone reuniones, con n8n | En puesta en marcha |
+| [**Asistente de WhatsApp**](https://mmendozamu.github.io/proyectos/asistente-whatsapp/) | Responde por texto o audio, revisa la agenda y coordina reuniones. Hecho con n8n | Demo funcionando |
 | **Panel de licitaciones** | Busca oportunidades en Mercado Público y ordena el seguimiento | En uso propio |
 | **A Buen Puerto** | Juego de rol y cartas para aprender modelos de negocio en talleres | En pruebas |
 | [**Trazia**](https://mmendozamu.github.io/proyectos/trazia/) | Reúne datos de inventario repartidos. Hecha con Python, Streamlit y SQLite | Proyecto de título |
