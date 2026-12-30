@@ -25,11 +25,14 @@ Trabajo por etapas: diagnosticar, diseñar, implementar, evaluar y mejorar. Lo q
 | [**Asistente de WhatsApp**](https://mmendozamu.github.io/proyectos/asistente-whatsapp/) | Responde por texto o audio, revisa la agenda y coordina reuniones. Hecho con n8n | Demo funcionando |
 | [**Pro Gestión Almacén**](https://mmendozamu.github.io/proyectos/pro-gestion-almacen/) | Punto de venta para almacenes y minimarkets, con y sin internet. [Ver el video](https://mmendozamu.github.io/proyectos/pro-gestion-almacen/#t-video) | Piloto |
 | [**Pro Gestión Café**](https://mmendozamu.github.io/proyectos/pro-gestion-cafe/) | Punto de venta para cafeterías: mesas, comandas y cuenta dividida. [Ver el video](https://mmendozamu.github.io/proyectos/pro-gestion-cafe/#t-video) | Piloto |
-| **Panel de licitaciones** | Busca oportunidades en Mercado Público y ordena el seguimiento | En uso propio |
+| [**Radar de Relatoría**](https://mmendozamu.github.io/proyectos/#radar) | Panel que busca licitaciones en Mercado Público y ordena el seguimiento | En uso propio |
+| [**Cotizador Pro360**](https://mmendozamu.github.io/proyectos/#cotizador-pro360) | Cotizaciones de servicios en PDF y Excel. Hecho con Python y Streamlit | Primera versión |
+| [**Bitácora de reuniones**](https://mmendozamu.github.io/demos/bitacora/) | Acuerdos, tareas y riesgos de cada reunión, con demo para probar | En uso propio |
+| [**Skills para Claude**](https://mmendozamu.github.io/skills/) | Dieciocho skills en español para negocios, proyectos y contenido | Disponibles |
 | [**A Buen Puerto**](https://mmendozamu.github.io/proyectos/#a-buen-puerto) | Juego de rol y cartas para aprender modelos de negocio en talleres | En pruebas |
 | [**Trazia**](https://mmendozamu.github.io/proyectos/trazia/) | Reúne datos de inventario repartidos. Hecha con Python, Streamlit y SQLite | Proyecto de título |
 | **Sistema de gestión financiera** | Herramienta de Pro Gestión para pymes, con Excel y VBA | En desarrollo |
-| **Trazo Vivo** | Dibujos hechos a mano convertidos en cuentos y cortos animados | En desarrollo |
+| [**Trazo Vivo**](https://mmendozamu.github.io/proyectos/#trazo-vivo) | Dibujos hechos a mano convertidos en cuentos y cortos animados | En desarrollo |
 
 ## Formación y experiencia
 
